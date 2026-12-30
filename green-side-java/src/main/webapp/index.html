@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!--=============== FAVICON ===============-->
+        <link rel="shortcut icon" href="assets/img/Logo.jpg" type="image/x-icon">
+
+        <!--=============== REMIX ICONS ===============-->
+        <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+
+        <!--=============== CSS ===============-->
+        <link rel="stylesheet" href="assets/css/styles.css">
+
+        <title>Responsive plants website - Risk Takers</title>
+    </head>
+    <body>
+        <!--==================== HEADER ====================-->
+        <header class="header" id="header">
+            <nav class="nav container">
+                <a href="assets/img/Logo.jpg" class="nav__logo">
+                    <i class="ri-leaf-line nav__logo-icon"></i> GREEN SIDE</a>
+                    
+
+                <div class="nav__menu" id="nav-menu">
+                    <ul class="nav__list">
+                        <li class="nav__item">
+                            <a href="#home" class="nav__link active-link">Home</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#about" class="nav__link">About</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#products" class="nav__link">Products</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#faqs" class="nav__link">FAQs</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#contact" class="nav__link">Contact Us</a>
+                        </li>
+                    </ul>
+
+                    <div class="nav__close" id="nav-close">
+                        <i class="ri-close-line"></i>
+                    </div>
+                </div>
+
+                <div class="nav__btns">
+                    <!-- Theme change button -->
+                    <i class="ri-moon-line change-theme" id="theme-button"></i>
+                    <button onclick="logout()" style="margin-left:10px; padding:5px 10px;">
+        Logout
+    </button>
+
+
+                    <div class="nav__toggle" id="nav-toggle">
+                        <i class="ri-menu-line"></i>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main class="main">
+            <!--==================== HOME ====================-->
+            <section class="home" id="home">
+                <div class="home__container container grid">
+                    <img src="assets/img/Main.jpg" alt="" class="home__img">
+
+                    <div class="home__data">
+                        <h1 class="home__title">
+                            Plants will make <br> your life better
+                        </h1>
+                        <p class="home__description">
+                            Create incredible plant design for your offices or apastaments. 
+                            Add fresness to your new ideas.
+                        </p>
+                        <a href="#about" class="button button--flex">
+                            Explore <i class="ri-arrow-right-down-line button__icon"></i>
+                        </a>
+                    </div>
+
+                    <div class="home__social">
+                        <span class="home__social-follow">Follow Us</span>
+
+                        <div class="home__social-links">
+                            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="home__social-link">
+                                <i class="ri-facebook-fill"></i>
+                            </a>
+                            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="home__social-link">
+                                <i class="ri-instagram-line"></i>
+                            </a>
+                            <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="Twiter" class="home__social-link">
+                                <i class="ri-twitter-fill"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!--==================== ABOUT ====================-->
+            <section class="about section container" id="about">
+                <div class="about__container grid">
+                    <img src="assets/img/about.png" alt="" class="about__img">
+
+                    <div class="about__data">
+                        <h2 class="section__title about__title">
+                            Who we really are & <br> why choose us
+                        </h2>
+
+                        <p class="about__description">
+                            We have over 4000+ unbiased reviews and our customers 
+                            trust our plant process and delivery service every time
+                        </p>
+
+                        <div class="about__details">
+                            <p class="about__details-description">
+                                <i class="ri-checkbox-fill about__details-icon"></i>
+                                We always deliver on time.
+                            </p>
+                            <p class="about__details-description">
+                                <i class="ri-checkbox-fill about__details-icon"></i>
+                                We give you guides to protect and care for your plants.
+                            </p>
+                            <p class="about__details-description">
+                                <i class="ri-checkbox-fill about__details-icon"></i>
+                                We always come over for a check-up after sale.
+                            </p>
+                            <p class="about__details-description">
+                                <i class="ri-checkbox-fill about__details-icon"></i>
+                                100% money back guaranteed.
+                            </p>
+                        </div>
+
+                        <a href="#products" class="button--link button--flex">
+                            Shop Now <i class="ri-arrow-right-down-line button__icon"></i>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!--==================== STEPS ====================-->
+            <section class="steps section container">
+                <div class="steps__bg">
+                    <h2 class="section__title-center steps__title">
+                        Steps to start your <br> plants off right
+                    </h2>
+
+                    <div class="steps__container grid">
+                        <div class="steps__card">
+                            <div class="steps__card-number">01</div>
+                            <h3 class="steps__card-title">Choose Plant</h3>
+                            <p class="steps__card-description">
+                                We have several varieties plants you can choose from.
+                            </p>
+                        </div>
+
+                        <div class="steps__card">
+                            <div class="steps__card-number">02</div>
+                            <h3 class="steps__card-title">Place an order</h3>
+                            <p class="steps__card-description">
+                                Once your order is set, we move to the next step which is the shipping.
+                            </p>
+                        </div>
+
+                        <div class="steps__card">
+                            <div class="steps__card-number">03</div>
+                            <h3 class="steps__card-title">Get plants delivered</h3>
+                            <p class="steps__card-description">
+                                Our delivery process is easy, you receive the plant direct to your door.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!--==================== PRODUCTS ====================-->
+            <section class="product section container" id="products">
+                <h2 class="section__title-center">
+                    Check out our <br> products
+                </h2>
+
+                <p class="product__description">
+                    Here are some selected plants from our showroom, all are in excellent 
+                    shape and has a long life span. Buy and enjoy best quality.
+                </p>
+
+                <div class="product__container grid" id="products-container">
+                    
+                </div>
+            </section>
+<section class="cart section container">
+    <h2 class="section__title-center">My Cart 🛒</h2>
+
+  <div id="cart-container" class="cart__container"></div>
+
+  <h3 id="total-price" class="cart__total">Total: ₹ 0</h3>
+<div class="payment-section">
+
+  <label for="paymentMethod">
+    Select Payment Method:
+  </label>
+
+  <select 
+    id="paymentMethod"
+    name="paymentMethod"
+    class="contact__input"
+    onchange="showPaymentFields()"
+  >
+    <option value="">Choose Payment</option>
+
+    <option value="UPI">UPI</option>
+
+    <option value="Credit Card">
+      Credit Card
+    </option>
+
+    <option value="Cash on Delivery">
+      Cash on Delivery
+    </option>
+
+  </select>
+
+  <div id="paymentDetails"></div>
+
+</div>
+
+<button onclick="checkout()" class="button cart__checkout">
+  Checkout
+</button>
+
+</section>
+
+<div class="orders section container">
+  <button onclick="getMyOrders()" class="button button--flex">
+    View My Orders 
+  </button>
+
+  <div id="orders-container" class="orders__container"></div>
+</div>
+
+<!-- ✅ LOGIN & SIGN UP SECTION -->
+<section class="login section container">
+  <h2 class="section__title-center" id="auth-heading">User Login</h2>
+
+  <div class="login__form">
+    <input type="text" id="signupName" placeholder="Enter your name" class="login__input" style="display:none;">
+    <input type="email" id="loginEmail" placeholder="Enter your email" class="login__input">
+    <input type="password" id="loginPassword" placeholder="Enter your password" class="login__input">
+
+    <button id="authSubmitBtn" onclick="login()" class="button login__btn">
+      Login
+    </button>
+    <p style="text-align:center; margin-top:10px; font-size:0.9rem;">
+      <a href="javascript:void(0)" id="authToggleLink" onclick="toggleAuthMode()">New user? Create an account</a>
+    </p>
+  </div>
+</section>
+
+
+            <!--==================== QUESTIONS ====================-->
+            <section class="questions section" id="faqs">
+                <h2 class="section__title-center questions__title container">
+                    Some common questions that<br> were frequently asked
+                </h2>
+
+                <div class="questions__container container grid">
+                    <div class="questions__group">
+                        <div class="questions__item">
+                            <header class="questions__header">
+                                <i class="ri-add-line questions__icon"></i>
+                                <h3 class="questions__item-title">
+                                    My flowers are falling off or dying?
+                                </h3>
+                            </header>
+
+                            <div class="questions__content">
+                                <p class="questions__description">
+                                    Plants are easy way to add color energy and transform your 
+                                    space but which planet is for you. Choosing the right plant.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="questions__item">
+                            <header class="questions__header">
+                                <i class="ri-add-line questions__icon"></i>
+                                <h3 class="questions__item-title">
+                                    What causes leaves to become pale?
+                                </h3>
+                            </header>
+
+                            <div class="questions__content">
+                                <p class="questions__description">
+                                    Plants are easy way to add color energy and transform your 
+                                    space but which planet is for you. Choosing the right plant.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="questions__item">
+                            <header class="questions__header">
+                                <i class="ri-add-line questions__icon"></i>
+                                <h3 class="questions__item-title">
+                                    What causes brown crispy leaves?
+                                </h3>
+                            </header>
+
+                            <div class="questions__content">
+                                <p class="questions__description">
+                                    Plants are easy way to add color energy and transform your 
+                                    space but which planet is for you. Choosing the right plant.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="questions__group">
+                        <div class="questions__item">
+                            <header class="questions__header">
+                                <i class="ri-add-line questions__icon"></i>
+                                <h3 class="questions__item-title">
+                                    How do i choose a plant?
+                                </h3>
+                            </header>
+
+                            <div class="questions__content">
+                                <p class="questions__description">
+                                    Plants are easy way to add color energy and transform your 
+                                    space but which planet is for you. Choosing the right plant.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="questions__item">
+                            <header class="questions__header">
+                                <i class="ri-add-line questions__icon"></i>
+                                <h3 class="questions__item-title">
+                                    How do I change the pots?
+                                </h3>
+                            </header>
+
+                            <div class="questions__content">
+                                <p class="questions__description">
+                                    Plants are easy way to add color energy and transform your 
+                                    space but which planet is for you. Choosing the right plant.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="questions__item">
+                            <header class="questions__header">
+                                <i class="ri-add-line questions__icon"></i>
+                                <h3 class="questions__item-title">
+                                    Why are gnats flying around my plant?
+                                </h3>
+                            </header>
+
+                            <div class="questions__content">
+                                <p class="questions__description">
+                                    Plants are easy way to add color energy and transform your 
+                                    space but which planet is for you. Choosing the right plant.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!--==================== CONTACT ====================-->
+            <section class="contact section container" id="contact">                
+                <div class="contact__container grid">
+                    <div class="contact__box">
+                        <h2 class="section__title">
+                            Reach out to us today <br> via any of the given <br> information
+                        </h2>
+
+                        <div class="contact__data">
+                            <div class="contact__information">
+                                <h3 class="contact__subtitle">Call us for instant support</h3>
+                                <span class="contact__description">
+                                    <i class="ri-phone-line contact__icon"></i>
+                                    +91 76914 22272
+                                </span>
+                            </div>
+
+                            <div class="contact__information">
+                                <h3 class="contact__subtitle">Write us by mail</h3>
+                                <span class="contact__description">
+                                    <i class="ri-mail-line contact__icon"></i>
+                                    greenside@gmail.com
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                  <form id="contactForm" class="contact__form">
+  
+  <div class="contact__inputs">
+    <input type="text" id="name" placeholder="Enter your name" class="contact__input">
+    
+    <input type="email" id="email" placeholder="Enter your email" class="contact__input">
+  </div>
+
+  <textarea id="message" placeholder="Enter your message" class="contact__input contact__textarea"></textarea>
+
+  <button type="submit" id="submitBtn" class="button contact__button">
+    Send Message
+  </button>
+
+  <p id="statusMsg"></p>
+
+</form>
+                </div>
+            </section>
+       
+        </main>
+
+        <!--==================== FOOTER ====================-->
+        <footer class="footer section">
+            <div class="footer__container container grid">
+                <div class="footer__content">
+                    <a href="#" class="footer__logo">
+                        <i class="ri-leaf-line footer__logo-icon"></i> GREEN SIDE
+                    </a>
+
+                    <h3 class="footer__title">
+                        Subscribe to our newsletter <br> to stay updated
+                    </h3>
+
+                    <div class="footer__subscribe">
+                        <input type="email" placeholder="Enter your email" class="footer__input">
+
+                        <button class="button button--flex footer__button">
+                            Subscribe
+                            <i class="ri-arrow-right-up-line button__icon"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="footer__content">
+                    <h3 class="footer__title">Our Address</h3>
+
+                    <ul class="footer__data">
+                        <li class="footer__information">100 feet road - Bangalore</li>
+                        <li class="footer__information">Karnataka - 560001</li>
+                        <li class="footer__information">123-456-789</li>
+                    </ul>
+                </div>
+
+                <div class="footer__content">
+                    <h3 class="footer__title">Contact Us</h3>
+
+                    <ul class="footer__data">
+                        <li class="footer__information">+91 76194 22272</li>
+                        
+                        <div class="footer__social">
+                            <a href="https://www.facebook.com/" class="footer__social-link">
+                                <i class="ri-facebook-fill"></i>
+                            </a>
+                            <a href="https://www.instagram.com/" class="footer__social-link">
+                                <i class="ri-instagram-line"></i>
+                            </a>
+                            <a href="https://twitter.com/" class="footer__social-link">
+                                <i class="ri-twitter-fill"></i>
+                            </a>
+                        </div>
+                    </ul>
+                </div>
+
+                <div class="footer__content">
+                    <h3 class="footer__title">
+                        We accept all credit cards
+                    </h3>
+
+                    <div class="footer__cards">
+                        <img src="assets/img/card1.png" alt="" class="footer__card">
+                        <img src="assets/img/card2.png" alt="" class="footer__card">
+                        <img src="assets/img/card3.png" alt="" class="footer__card">
+                        <img src="assets/img/card4.png" alt="" class="footer__card">
+                    </div>
+                </div>
+            </div>
+
+            <p class="footer__copy">&#169; Risk Takers. All rigths reserved</p>
+        </footer>
+        
+        <!--=============== SCROLL UP ===============-->
+        <a href="#" class="scrollup" id="scroll-up"> 
+            <i class="ri-arrow-up-fill scrollup__icon"></i>
+        </a>
+
+        <!--=============== SCROLL REVEAL ===============-->
+        <script src="assets/js/scrollreveal.min.js"></script>
+        
+        <!--=============== MAIN JS ===============-->
+        <script src="assets/js/main.js"></script>
+<script>
+let cart = [];
+let productsById = {};
+let isSignupMode = false;
+
+function addToCart(productId) {
+  const product = productsById[productId];
+  if (!product) {
+    return;
+  }
+
+  const existing = cart.find(item => item.id === product.id);
+
+  if (existing) {
+    existing.quantity += 1;
+  } else {
+    cart.push({ ...product, quantity: 1 });
+  }
+
+  saveCart();
+  displayCart();
+}
+
+
+function displayCart() {
+  const cartContainer = document.getElementById("cart-container");
+  const totalPriceEl = document.getElementById("total-price");
+
+  cartContainer.innerHTML = "";
+
+  if (cart.length === 0) {
+    cartContainer.innerHTML = "<p>No items in cart</p>";
+    totalPriceEl.innerText = "Total: ₹ 0";
+    return;
+  }
+
+  let total = 0;
+
+  cart.forEach((item, index) => {
+    total += item.price * item.quantity;
+
+    cartContainer.innerHTML += `
+      <div class="cart__item">
+        <div>
+          <h4>${item.name}</h4>
+          <p>₹ ${item.price} x ${item.quantity}</p>
+
+          
+           <div class="cart__qty">
+            <button class="qty-btn minus" onclick="decreaseQty(${index})">−</button>
+            <span class="qty-value">${item.quantity}</span>
+            <button class="qty-btn plus" onclick="increaseQty(${index})">+</button>
+            </div>
+          </div>
+       
+
+       <button class="cart__remove" onclick="removeFromCart(${index})">
+        <i class="ri-delete-bin-line"></i>
+        </button>
+      </div>
+    `;
+  });
+
+  totalPriceEl.innerText = "Total: ₹ " + total;
+}
+
+function increaseQty(index) {
+  cart[index].quantity += 1;
+  saveCart();
+  displayCart();
+}
+
+function decreaseQty(index) {
+  if (cart[index].quantity > 1) {
+    cart[index].quantity -= 1;
+  } else {
+    cart.splice(index, 1); // remove if 0
+  }
+
+  saveCart();
+  displayCart();
+}
+
+// function displayCart() {
+//   const cartContainer = document.getElementById("cart-container");
+//   const totalPriceEl = document.getElementById("total-price");
+
+//   cartContainer.innerHTML = "";
+
+//   if (cart.length === 0) {
+//     cartContainer.innerHTML = "<p>No items in cart</p>";
+//     totalPriceEl.innerText = "Total: ₹ 0";
+//     return;
+//   }
+
+//   let total = 0;
+
+//  cart.forEach((item, index) => {
+//   total += item.price;
+
+//   cartContainer.innerHTML += `
+//     <div class="cart__item">
+//       <div>
+//         <h4>${item.name}</h4>
+//         <p>₹ ${item.price}</p>
+//       </div>
+//       <button class="cart__remove" onclick="removeFromCart(${index})">❌</button>
+//     </div>
+//   `;
+// });
+
+//   totalPriceEl.innerText = "Total: ₹ " + total;
+// }
+function removeFromCart(index) {
+  cart.splice(index, 1);
+  saveCart();
+  displayCart();
+}
+function saveCart() {
+  localStorage.setItem("cart", JSON.stringify(cart));
+}
+
+function loadCart() {
+  const savedCart = localStorage.getItem("cart");
+  if (savedCart) {
+    cart = JSON.parse(savedCart);
+  }
+}
+async function loadProducts() {
+  try {
+    const res = await fetch("api/products");
+    if (!res.ok) {
+      throw new Error("Failed to load products");
+    }
+    const products = await res.json();
+
+    const container = document.getElementById("products-container");
+
+    // clear old content
+    container.innerHTML = "";
+    productsById = {};
+
+    products.forEach(product => {
+      productsById[product.id] = product;
+      container.innerHTML += `
+        <div class="product__card">
+          <img src="${product.image}" class="product__img">
+
+          <h3 class="product__title">${product.name}</h3>
+
+          <span class="product__price">₹${product.price}</span>
+
+          <p>${product.description || ""}</p>
+
+          <button class="button add-to-cart-btn" onclick="addToCart(${product.id})">
+             <i class="ri-shopping-cart-line"></i> Add To Cart
+          </button>
+        </div>
+      `;
+    });
+
+  } catch (error) {
+    console.error("Error loading products:", error);
+  }
+}
+loadCart();
+loadProducts();
+displayCart();
+
+
+function showPaymentFields() {
+
+  const method =
+    document.getElementById("paymentMethod").value;
+
+  const paymentDiv =
+    document.getElementById("paymentDetails");
+
+  if (method === "UPI") {
+
+    paymentDiv.innerHTML = `
+      <input 
+        type="text"
+        id="upiId"
+        placeholder="Enter UPI ID"
+        class="contact__input"
+         style="margin-top: 15px;"
+      >
+    `;
+  }
+
+  else if (method === "Credit Card") {
+
+    paymentDiv.innerHTML = `
+      <input 
+        type="text"
+        id="cardNumber"
+        placeholder="Enter Card Number"
+        class="contact__input"
+      >
+
+      <input 
+        type="text"
+        id="cvv"
+        placeholder="Enter CVV"
+        class="contact__input"
+      >
+
+      <input 
+        type="text"
+        id="expiry"
+        placeholder="MM/YY"
+        class="contact__input"
+      >
+    `;
+  }
+
+  else {
+    paymentDiv.innerHTML = "";
+  }
+}
+
+
+async function checkout() {
+    const paymentMethod =
+  document.getElementById("paymentMethod").value;
+  if (!paymentMethod) {
+  alert("Please select payment method");
+  return;
+}
+
+if (paymentMethod === "UPI") {
+
+  const upi =
+    document.getElementById("upiId").value;
+
+  if (!upi) {
+    alert("Please enter UPI ID");
+    return;
+  }
+}
+
+if (paymentMethod === "Credit Card") {
+
+  const card =
+    document.getElementById("cardNumber").value;
+
+  const cvv =
+    document.getElementById("cvv").value;
+
+  const expiry =
+    document.getElementById("expiry").value;
+
+  if (!card || !cvv || !expiry) {
+    alert("Please fill card details");
+    return;
+  }
+}
+let paymentInfo = "";
+
+if (paymentMethod === "UPI") {
+
+  paymentInfo =
+    document.getElementById("upiId").value;
+}
+
+if (paymentMethod === "Credit Card") {
+
+  const card =
+    document.getElementById("cardNumber").value;
+
+  paymentInfo =
+    "XXXX-XXXX-" + card.slice(-4);
+}
+  const token = localStorage.getItem("token");
+
+  if (!token) {
+    alert("Please login first ❌");
+    return;
+  }
+
+  if (cart.length === 0) {
+    alert("Cart is empty");
+    return;
+  }
+
+  try {
+    const res = await fetch("api/orders", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "Authorization": `Bearer ${token}`
+      },
+      body: JSON.stringify({
+        items: cart.map(item => ({
+          id: item.id,
+          quantity: item.quantity
+        })),
+        paymentMethod,
+        paymentInfo
+      })
+    });
+
+    const data = await res.json();
+
+    if (!res.ok) {
+      alert(data.message || "Token failed ❌");
+      return;
+    }
+
+    alert("Order placed successfully 🎉");
+
+    cart = [];
+    localStorage.removeItem("cart");
+    displayCart();
+
+  } catch (error) {
+    console.error(error);
+    alert("Error placing order");
+  }
+}
+
+document.getElementById("contactForm").addEventListener("submit", async function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("name").value;
+  const email = document.getElementById("email").value;
+  const message = document.getElementById("message").value;
+
+  if (!name || !email || !message) {
+    alert("Please fill all fields");
+    return;
+  }
+
+  try {
+    const res = await fetch("api/contact", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({ name, email, message })
+    });
+
+    const data = await res.json();
+
+    if (!res.ok) {
+      alert(data.message || "Error sending message");
+      return;
+    }
+
+    alert("Message sent successfully!");
+    document.getElementById("contactForm").reset();
+
+  } catch (err) {
+    console.error(err);
+    alert("Error sending message");
+  }
+});
+
+function toggleAuthMode() {
+  isSignupMode = !isSignupMode;
+  const heading = document.getElementById("auth-heading");
+  const nameInput = document.getElementById("signupName");
+  const submitBtn = document.getElementById("authSubmitBtn");
+  const toggleLink = document.getElementById("authToggleLink");
+
+  if (isSignupMode) {
+    heading.innerText = "Create Account";
+    nameInput.style.display = "block";
+    submitBtn.innerText = "Sign Up";
+    submitBtn.setAttribute("onclick", "signup()");
+    toggleLink.innerText = "Already have an account? Login";
+  } else {
+    heading.innerText = "User Login";
+    nameInput.style.display = "none";
+    submitBtn.innerText = "Login";
+    submitBtn.setAttribute("onclick", "login()");
+    toggleLink.innerText = "New user? Create an account";
+  }
+}
+
+async function signup() {
+  const name = document.getElementById("signupName").value.trim();
+  const email = document.getElementById("loginEmail").value.trim();
+  const password = document.getElementById("loginPassword").value;
+
+  if (!name || !email || !password) {
+    alert("Please fill all fields");
+    return;
+  }
+
+  try {
+    const res = await fetch("api/auth/signup", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({ name, email, password })
+    });
+
+    const data = await res.json();
+
+    if (res.ok) {
+      alert(data.message || "User registered successfully");
+      toggleAuthMode();
+    } else {
+      alert(data.message || "Registration failed");
+    }
+  } catch (err) {
+    console.error(err);
+    alert("Error registering account");
+  }
+}
+
+async function login() {
+  const email = document.getElementById("loginEmail").value.trim();
+  const password = document.getElementById("loginPassword").value;
+
+  if (!email || !password) {
+    alert("Please fill all fields");
+    return;
+  }
+
+  try {
+    const res = await fetch("api/auth/login", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({ email, password })
+    });
+
+    const data = await res.json();
+
+ if (res.ok) {
+  alert("Login successful ✅");
+
+  localStorage.setItem("token", data.token);
+
+  // ✅ scroll to orders section after login
+  document.querySelector(".orders").scrollIntoView({
+    behavior: "smooth"
+  });
+
+} else {
+  alert(data.message || "Login failed");
+}
+
+  } catch (err) {
+    console.error(err);
+    alert("Error logging in");
+  }
+}
+async function getMyOrders() {
+  const token = localStorage.getItem("token");
+
+  if (!token) {
+    alert("Please login first");
+    return;
+  }
+
+  try {
+    const res = await fetch("api/orders/my", {
+      headers: {
+        "Authorization": `Bearer ${token}`
+      }
+    });
+
+    const orders = await res.json();
+
+    if (!res.ok) {
+      alert(orders.message || "Error fetching orders");
+      return;
+    }
+
+    const container = document.getElementById("orders-container");
+    container.innerHTML = "";
+
+    if (!Array.isArray(orders) || orders.length === 0) {
+      container.innerHTML = "<p>No orders found yet.</p>";
+      return;
+    }
+
+    orders.forEach(order => {
+      const div = document.createElement("div");
+      div.classList.add("order__card");
+
+      const itemList = Array.isArray(order.items) ? order.items : [];
+      const orderDate = order.createdAt ? new Date(order.createdAt).toLocaleString() : "";
+
+      div.innerHTML = `
+        <h4>Order #${order.id}</h4>
+        <p><strong>Total:</strong> ₹${order.totalAmount}</p>
+        <p><strong>Items:</strong> ${itemList.length}</p>
+        <p><strong>Payment:</strong> ${order.paymentMethod || ""}</p>
+        <p><strong>Status:</strong> ${order.status || "PLACED"}</p>
+        ${orderDate ? `<p><strong>Date:</strong> ${orderDate}</p>` : ""}
+      `;
+      container.appendChild(div);
+    });
+
+  } catch (err) {
+    console.error(err);
+    alert("Error fetching orders");
+  }
+}
+async function viewMyOrders() {
+  const token = localStorage.getItem("token");
+
+  if (!token) {
+    alert("Please login first ❌");
+    return;
+  }
+
+  try {
+    const res = await fetch("api/orders/my", {
+      method: "GET",
+      headers: {
+        "Authorization": `Bearer ${token}`   // ✅ IMPORTANT
+      }
+    });
+
+    const data = await res.json();
+
+    if (!res.ok) {
+      alert(data.message || "Error fetching orders ❌");
+      return;
+    }
+
+    console.log("My Orders:", data);
+    alert("Check console for orders");
+
+  } catch (error) {
+    console.error(error);
+    alert("Error fetching orders");
+  }
+}
+function logout() {
+    localStorage.removeItem("token");
+    alert("Logged out successfully");
+    location.reload();
+  }
+</script>
+<!-- <script src="assets/js/contact.js"></script> -->
+  </body>
+</html>

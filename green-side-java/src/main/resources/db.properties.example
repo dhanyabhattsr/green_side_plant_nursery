@@ -1,0 +1,16 @@
+# =====================================================================
+# Green Side Plant Nursery - Database & Security Configuration Template
+# Copy this file to `db.properties` in the same folder and fill in your
+# local values. Never commit your real `db.properties` to Git.
+#
+# Environment variables DB_URL, DB_USER, DB_PASSWORD, APP_TOKEN_SECRET
+# override these values automatically when set.
+# =====================================================================
+
+db.url=jdbc:mysql://localhost:3306/plant_nursery?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+db.username=root
+db.password=YOUR_MYSQL_PASSWORD
+
+# Replace with a strong random string (at least 32 characters)
+app.token.secret=CHANGE_ME_TO_A_LONG_RANDOM_SECRET_KEY_AT_LEAST_32_CHARS
+app.token.expiry.hours=24

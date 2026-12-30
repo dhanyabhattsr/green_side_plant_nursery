@@ -1,0 +1,17 @@
+# Maven build output
+target/
+
+# Exported MongoDB data and generated SQL dump (may contain user info)
+database/mongo_export/
+database/Plant_Nursery_Migration/
+database/migration_data.sql
+
+# Local secrets (remove from git tracking if customized)
+src/main/resources/db.properties
+
+# IDE files
+.idea/
+*.iml
+.settings/
+.project
+.classpath
